@@ -1,0 +1,16 @@
+from tkinter import *
+
+root = Tk()
+root.title("Button Event")
+root.geometry("400x300")
+
+def click():
+    label.config(text="Hello, Welcome!")
+
+button = Button(root, text="Click Me", command=click)
+button.pack()
+
+label = Label(root, text="")
+label.pack()
+
+root.mainloop()

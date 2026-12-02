@@ -1,0 +1,9 @@
+{
+    "application_name": "Student Management System",
+    "version": "1.0.0",
+    "settings": {
+        "max_students": 100,
+        "allow_registration": true,
+        "allow_course_drop": true
+    }
+}
